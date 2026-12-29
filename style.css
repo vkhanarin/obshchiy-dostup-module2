@@ -20,7 +20,7 @@ header{height:68vw;background:radial-gradient(ellipse at 72% 0,#355164,transpare
 i,.hint{font:normal 3.8vw/1 note,cursive;position:absolute}
 .train i{color:var(--ink);right:7%;bottom:3%;transform:rotate(-3deg)}
 h1,h2,strong{position:absolute;font:normal 14.6vw/.88 club,serif;pointer-events:none}
-h1{left:3vw;top:20vw;text-shadow:0 .14vw .5vw #1b100c44}
+h1{left:3vw;top:20vw;text-shadow:0 .11vw .24vw #182937cc,0 .30vw .68vw #18293766}
 .mark{position:absolute;top:7vw;left:42vw;width:16vw;stroke:var(--red);stroke-width:6;animation:spin 45s linear infinite;pointer-events:none}
 @keyframes spin{to{transform:rotate(360deg)}}
 .down{position:absolute;left:4%;bottom:5%;font:6vw/1 sans-serif}
@@ -67,7 +67,7 @@ h1{top:19vw;font-size:22vw}.mark{width:26vw;left:68%;top:47%}
 .train i,.hint,.lamp i{font-size:7vw}.down{font-size:10vw;bottom:2%;left:2%}
 section{height:134vw}h2{top:9vw;font-size:21vw}em{position:absolute;left:100%;top:-4vw;font-size:33vw}
 .pile{top:33%;width:77%;height:46%;right:11%}.pile label{padding:2vw 2vw 8vw}.pile i{font-size:5vw}.hint{right:24%;bottom:11%}
-.strip a{width:32vw;margin:0 1vw}.strip img{height:43vw}.film{padding:5vw 0}.film:before,.film:after{height:2vw;background-size:5vw}small{top:-2.2vw;font-size:1.8vw}
+.strip a{width:32vw;margin:0 1vw}.strip img{height:43vw}.film{padding:5vw 0}.film:before,.film:after{height:2vw;background-size:5vw}small{top:-2.2vw;font-size:2.5vw}
 footer{height:128vw}.lamp img{width:100%;mask-image:none}.lamp strong{font-size:19vw;top:16%}.lamp b{left:25%;bottom:18%;height:19%}.lamp i{top:52%;left:9%}.lamp b:after{width:5vw;height:7vw}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.film{overflow-x:auto}.strip a[aria-hidden]{display:none}}
